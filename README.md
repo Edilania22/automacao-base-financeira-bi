@@ -1,4 +1,4 @@
-## Automação de Base Financeira com Python, SQLite e Power BI
+# Automação de Base Financeira com Python, SQLite e Power BI
 
 Este projeto tem como objetivo automatizar a consolidação de informações financeiras de projetos, a partir de planilhas Excel, estruturando os dados em um banco SQLite para posterior conexão com dashboards no Power BI.
 
@@ -40,3 +40,4 @@ automacao-base-financeira-bi
 ├── imagens
 │   └── dashboard_exemplo.png
 └── README.md
+
