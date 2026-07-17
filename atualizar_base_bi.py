@@ -12,12 +12,7 @@ import pandas as pd
 # =====================================================
 
 PASTA_BASE = Path(
-    r"C:\Users\edilania.gomes\OneDrive - LAFAE\Documentos - FINANCEIRO\Financeiro_Bi"
-)
-
-PASTA_SCRIPTS = PASTA_BASE / "Scripts"
-PASTA_BANCO = PASTA_BASE / "Banco"
-PASTA_LOGS = PASTA_BASE / "Logs"
+    r"" ##Colocar o caminho da pasta que será utilizada no código 
 
 CAMINHO_BANCO = PASTA_BANCO / "base_financeira_projetos.db"
 
